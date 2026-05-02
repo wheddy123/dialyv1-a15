@@ -206,13 +206,91 @@ button {
   box-shadow: var(--shadow);
 }
 
-.hero-preview-card img {
-  display: block;
-  width: 100%;
-  height: min(72svh, 760px);
-  object-fit: cover;
-  object-position: top center;
-  filter: saturate(1.02) contrast(1.03);
+.hero-preview-art {
+  min-height: min(72svh, 760px);
+  background:
+    radial-gradient(circle at 30% 30%, rgba(124, 247, 247, 0.14), transparent 12rem),
+    radial-gradient(circle at 68% 34%, rgba(244, 194, 109, 0.12), transparent 16rem),
+    linear-gradient(180deg, rgba(5, 18, 34, 0.85), rgba(4, 14, 28, 0.95));
+}
+
+.hero-art-grid,
+.hero-art-orbit,
+.hero-art-core,
+.hero-art-node {
+  position: absolute;
+}
+
+.hero-art-grid {
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(124, 247, 247, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124, 247, 247, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.45));
+}
+
+.hero-art-orbit {
+  left: 50%;
+  top: 48%;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 247, 247, 0.2);
+  transform: translate(-50%, -50%);
+}
+
+.orbit-one {
+  width: 72%;
+  height: 72%;
+}
+
+.orbit-two {
+  width: 42%;
+  height: 42%;
+}
+
+.hero-art-core {
+  left: 50%;
+  top: 48%;
+  width: 170px;
+  height: 170px;
+  border-radius: 999px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 35% 35%, rgba(124, 247, 247, 0.5), rgba(102, 178, 255, 0.18) 48%, rgba(3, 17, 27, 0.92) 70%);
+  border: 1px solid rgba(124, 247, 247, 0.24);
+  box-shadow: 0 0 50px rgba(102, 178, 255, 0.14);
+}
+
+.hero-art-core span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(3, 17, 27, 0.62);
+  border: 1px solid rgba(124, 247, 247, 0.2);
+}
+
+.hero-art-node {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--amber), var(--cyan));
+  box-shadow: 0 0 24px rgba(124, 247, 247, 0.22);
+}
+
+.node-a {
+  left: 18%;
+  top: 26%;
+}
+
+.node-b {
+  right: 19%;
+  top: 38%;
+}
+
+.node-c {
+  left: 28%;
+  bottom: 20%;
 }
 
 .hero-preview-overlay {
@@ -660,9 +738,8 @@ button {
     max-width: 100%;
   }
 
-  .hero-preview-card img {
-    height: auto;
-    max-height: 70svh;
+  .hero-preview-art {
+    min-height: 60svh;
   }
 
   .source-list {
