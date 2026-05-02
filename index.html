@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Địa lý trong Cách mạng Công nghiệp 4.0</title>
+    <meta
+      name="description"
+      content="Web scrollytelling tương tác về vai trò của địa lý trong Cách mạng Công nghiệp 4.0."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Lexend:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <div class="ambient-grid" aria-hidden="true"></div>
+      <div class="ambient-glow" aria-hidden="true"></div>
+
+      <header class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Geo Intelligence / Scrollytelling Demo</p>
+          <h1>Địa lý trong Cách mạng Công nghiệp 4.0</h1>
+          <p class="hero-summary">
+            Khi dữ liệu không gian kết hợp với AI, đám mây và cảm biến thời gian
+            thực, địa lý không còn chỉ là bản đồ mà trở thành lớp hạ tầng cho ra
+            quyết định.
+          </p>
+
+          <div class="hero-actions">
+            <button class="primary-button" type="button" data-scroll-target="#story">
+              Bắt đầu khám phá
+            </button>
+            <a class="secondary-button" href="#sources">Xem nguồn tư liệu</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Các ý chính">
+            <li>Dữ liệu không gian giúp đọc bối cảnh và tối ưu nguồn lực</li>
+            <li>Scroll dọc, preview mờ ở cạnh, click mở chi tiết</li>
+            <li>Thiết kế tĩnh gọn, deploy lên Vercel không cần build</li>
+          </ul>
+        </div>
+
+        <div class="hero-preview">
+          <div class="hero-preview-card">
+            <img
+              src="./assets/hero-infographic.png"
+              alt="Infographic chủ đề Địa lý trong Cách mạng Công nghiệp 4.0"
+            />
+            <div class="hero-preview-overlay">
+              <p class="preview-label">Preview nguồn cảm hứng</p>
+              <p class="preview-note">
+                Bản dựng lấy cảm hứng từ infographic gốc và chuyển sang trải
+                nghiệm cuộn dọc tương tác.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="sources-section" id="sources">
+        <div class="section-head">
+          <p class="eyebrow">Nguồn báo chí &amp; tài liệu</p>
+          <h2>Mở đầu bằng nguồn trước, kể chuyện sau</h2>
+        </div>
+
+        <div class="source-list">
+          <a class="source-item" href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noreferrer">
+            <span class="source-index">01</span>
+            <span class="source-content">
+              <strong>VoltAgent / awesome-design-md</strong>
+              <small>Tư duy đóng khung design system cho AI agent</small>
+            </span>
+          </a>
+          <a class="source-item" href="https://www.weforum.org/stories/2023/01/what-is-the-fourth-industrial-revolution/" target="_blank" rel="noreferrer">
+            <span class="source-index">02</span>
+            <span class="source-content">
+              <strong>World Economic Forum</strong>
+              <small>Tổng quan về Cách mạng Công nghiệp lần thứ tư</small>
+            </span>
+          </a>
+          <a class="source-item" href="https://www.esa.int/Applications/Observing_the_Earth" target="_blank" rel="noreferrer">
+            <span class="source-index">03</span>
+            <span class="source-content">
+              <strong>European Space Agency</strong>
+              <small>Ứng dụng quan sát Trái Đất và dữ liệu viễn thám</small>
+            </span>
+          </a>
+          <a class="source-item" href="https://www.un.org/en/climatechange/science/climate-issues/technology" target="_blank" rel="noreferrer">
+            <span class="source-index">04</span>
+            <span class="source-content">
+              <strong>United Nations</strong>
+              <small>Công nghệ, khí hậu và phát triển bền vững</small>
+            </span>
+          </a>
+          <a class="source-item" href="https://education.nationalgeographic.org/resource/gis-geographic-information-system/" target="_blank" rel="noreferrer">
+            <span class="source-index">05</span>
+            <span class="source-content">
+              <strong>National Geographic Education</strong>
+              <small>Khái niệm GIS và dữ liệu địa không gian</small>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <main class="story-layout" id="story">
+        <aside class="sticky-preview">
+          <div class="preview-panel" id="previewPanel">
+            <p class="preview-tag" id="previewTag">01 / Khái niệm</p>
+            <h2 id="previewTitle">Địa lý là lớp dữ liệu nền cho ra quyết định</h2>
+            <p id="previewDescription">
+              Từ bản đồ số, GPS, viễn thám đến GIS, địa lý cung cấp hệ trục để
+              kết nối dữ liệu với không gian thật.
+            </p>
+
+            <div class="preview-figure" id="previewFigure">
+              <span>Spatial data layer</span>
+            </div>
+
+            <ul class="preview-points" id="previewPoints">
+              <li>Đọc đúng vị trí, quy mô, mật độ và quan hệ vùng</li>
+              <li>Biến dữ liệu rời rạc thành bối cảnh có thể hành động</li>
+              <li>Tăng chất lượng dự báo và quy hoạch</li>
+            </ul>
+          </div>
+        </aside>
+
+        <section class="story-column" aria-label="Nội dung chính">
+          <article
+            class="story-card is-active"
+            id="card-concept"
+            data-index="01"
+            data-label="Khái niệm"
+            data-title="Địa lý là lớp dữ liệu nền cho ra quyết định"
+            data-description="Từ bản đồ số, GPS, viễn thám đến GIS, địa lý cung cấp hệ trục để kết nối dữ liệu với không gian thật."
+            data-figure="Spatial data layer"
+            data-points="Đọc đúng vị trí, quy mô, mật độ và quan hệ vùng|Biến dữ liệu rời rạc thành bối cảnh có thể hành động|Tăng chất lượng dự báo và quy hoạch"
+            data-detail-title="Khái niệm: Địa lý trong kỷ nguyên số"
+            data-detail-copy="Địa lý hiện đại không dừng ở mô tả lãnh thổ. Khi kết hợp với dữ liệu số, nó trở thành lớp hạ tầng để nhận biết mô hình phân bố, phát hiện xu hướng và hỗ trợ ra quyết định trong sản xuất, giao thông, quản trị đô thị và môi trường."
+          >
+            <div class="card-head">
+              <p class="card-index">01</p>
+              <p class="card-label">Khái niệm</p>
+            </div>
+            <h3>Địa lý cung cấp nền tảng dữ liệu không gian</h3>
+            <p>
+              Đây là lớp “ngữ cảnh” để AI, IoT và dữ liệu lớn hiểu được điều gì
+              đang diễn ra ở đâu, với ai và tác động đến vùng nào.
+            </p>
+            <div class="card-chips">
+              <span>GIS</span>
+              <span>GPS</span>
+              <span>Viễn thám</span>
+            </div>
+            <button class="detail-button" type="button">Xem chi tiết</button>
+          </article>
+
+          <article
+            class="story-card"
+            id="card-factors"
+            data-index="02"
+            data-label="Yếu tố địa lý"
+            data-title="Ba yếu tố địa lý định hình năng lực phát triển"
+            data-description="Tài nguyên, vị trí và dân số là ba cụm biến số giúp giải thích lợi thế cạnh tranh của một lãnh thổ."
+            data-figure="Resource / Location / Population"
+            data-points="Tài nguyên cho biết năng lực đầu vào|Vị trí quyết định kết nối và logistics|Dân số phản ánh lao động, tiêu dùng và nhu cầu dịch vụ"
+            data-detail-title="Yếu tố địa lý: từ tiềm lực sang lợi thế"
+            data-detail-copy="Trong CMCN 4.0, ba yếu tố địa lý truyền thống được đọc lại bằng ngôn ngữ dữ liệu. Một quốc gia có thể dùng vị trí để tối ưu chuỗi cung ứng, dùng dữ liệu dân số để hoạch định dịch vụ thông minh, và dùng bản đồ tài nguyên để cân bằng tăng trưởng với bền vững."
+          >
+            <div class="card-head">
+              <p class="card-index">02</p>
+              <p class="card-label">Yếu tố địa lý</p>
+            </div>
+            <h3>Tài nguyên, vị trí, dân số</h3>
+            <p>
+              Không chỉ là dữ kiện sách giáo khoa, đây là ba lớp dữ liệu giúp đọc
+              sức mạnh sản xuất, khả năng kết nối và áp lực phát triển.
+            </p>
+            <div class="mini-grid">
+              <button class="mini-tile" type="button" data-mini-title="Tài nguyên" data-mini-copy="Khoáng sản, đất, nước và năng lượng cho biết năng lực cung ứng đầu vào và bài toán khai thác bền vững.">
+                <strong>Tài nguyên</strong>
+                <span>Đầu vào chiến lược</span>
+              </button>
+              <button class="mini-tile" type="button" data-mini-title="Vị trí" data-mini-copy="Vị trí địa lý quyết định mức độ kết nối thị trường, hạ tầng và vai trò trung chuyển trong khu vực.">
+                <strong>Vị trí</strong>
+                <span>Kết nối &amp; logistics</span>
+              </button>
+              <button class="mini-tile" type="button" data-mini-title="Dân số" data-mini-copy="Quy mô, cơ cấu và chất lượng dân số ảnh hưởng trực tiếp đến lao động số, dịch vụ công và thị trường tiêu dùng.">
+                <strong>Dân số</strong>
+                <span>Lao động &amp; tiêu dùng</span>
+              </button>
+            </div>
+            <button class="detail-button" type="button">Xem chi tiết</button>
+          </article>
+
+          <article
+            class="story-card"
+            id="card-apps"
+            data-index="03"
+            data-label="Ứng dụng"
+            data-title="Công nghệ 4.0 biến địa lý thành hệ điều hành của thực địa"
+            data-description="Từ viễn thám, AI, cloud đến smart city, địa lý trở thành lớp điều phối vận hành ngoài đời thật."
+            data-figure="Applied geospatial stack"
+            data-points="Giám sát diện rộng bằng dữ liệu vệ tinh|Dự báo bằng AI trên dữ liệu không gian|Quản trị đô thị qua cảm biến và bản đồ số"
+            data-detail-title="Ứng dụng: địa lý đi vào vận hành"
+            data-detail-copy="Khi dữ liệu địa không gian được đồng bộ lên cloud và xử lý bằng AI, nhiều quyết định vốn chậm và cảm tính có thể trở nên nhanh hơn, chính xác hơn và cập nhật theo thời gian thực trong nông nghiệp, giao thông, ứng phó thiên tai và quy hoạch đô thị."
+          >
+            <div class="card-head">
+              <p class="card-index">03</p>
+              <p class="card-label">Ứng dụng</p>
+            </div>
+            <h3>Viễn thám, AI, cloud và thành phố thông minh</h3>
+            <p>
+              Cốt lõi không nằm ở một công nghệ lẻ, mà ở cách nhiều lớp công nghệ
+              cùng đọc một không gian sống và phản hồi gần thời gian thực.
+            </p>
+            <div class="mini-grid mini-grid-app">
+              <button class="mini-tile" type="button" data-mini-title="Viễn thám & GIS" data-mini-copy="Theo dõi lớp phủ bề mặt, tài nguyên, biến đổi khí hậu và phân tích vùng bằng bản đồ số.">
+                <strong>Viễn thám &amp; GIS</strong>
+                <span>Quan sát không gian</span>
+              </button>
+              <button class="mini-tile" type="button" data-mini-title="AI" data-mini-copy="AI nhận diện mẫu phân bố, dự báo thiên tai, giao thông và nhu cầu hạ tầng.">
+                <strong>AI</strong>
+                <span>Dự báo &amp; nhận diện</span>
+              </button>
+              <button class="mini-tile" type="button" data-mini-title="Điện toán đám mây" data-mini-copy="Cloud lưu trữ và xử lý lượng lớn dữ liệu bản đồ, cảm biến và ảnh vệ tinh.">
+                <strong>Điện toán đám mây</strong>
+                <span>Mở rộng xử lý</span>
+              </button>
+              <button class="mini-tile" type="button" data-mini-title="Thành phố thông minh" data-mini-copy="Dữ liệu giao thông, dân cư và hạ tầng được nối với bản đồ vận hành để hỗ trợ quản trị đô thị.">
+                <strong>Smart city</strong>
+                <span>Điều phối thực địa</span>
+              </button>
+            </div>
+            <button class="detail-button" type="button">Xem chi tiết</button>
+          </article>
+
+          <article
+            class="story-card"
+            id="card-impact"
+            data-index="04"
+            data-label="Tác động"
+            data-title="Địa lý số tạo tác động vượt ra ngoài lớp bản đồ"
+            data-description="Tác động cuối cùng nằm ở tăng trưởng, quản lý bền vững và an toàn cho cộng đồng."
+            data-figure="Impact matrix"
+            data-points="Mở rộng năng lực cạnh tranh vùng|Giảm lãng phí trong quy hoạch và khai thác|Tăng chủ động trước rủi ro và biến động"
+            data-detail-title="Tác động: từ dữ liệu đến chất lượng sống"
+            data-detail-copy="Khi đọc được không gian chính xác hơn, xã hội có thể phân bổ hạ tầng, dịch vụ, nguồn lực và phản ứng rủi ro tốt hơn. Đó là lúc địa lý số tác động trực tiếp đến tăng trưởng, bền vững và mức sống hàng ngày."
+          >
+            <div class="card-head">
+              <p class="card-index">04</p>
+              <p class="card-label">Tác động</p>
+            </div>
+            <h3>Kinh tế, bền vững và an toàn</h3>
+            <p>
+              Câu chuyện cuối cùng không nằm ở công nghệ đẹp đến đâu, mà ở việc nó
+              giúp xã hội vận hành khôn ngoan hơn thế nào.
+            </p>
+            <div class="impact-stack">
+              <button class="impact-row" type="button" data-mini-title="Thúc đẩy kinh tế" data-mini-copy="Quy hoạch tốt hơn giúp tối ưu hạ tầng, logistics và năng suất vùng, từ đó mở rộng năng lực cạnh tranh.">
+                <strong>Thúc đẩy kinh tế</strong>
+                <span>Hạ tầng, logistics, năng suất</span>
+              </button>
+              <button class="impact-row" type="button" data-mini-title="Quản lý bền vững" data-mini-copy="Dữ liệu không gian hỗ trợ giám sát tài nguyên, sử dụng đất và khí hậu để giảm lãng phí và xung đột phát triển.">
+                <strong>Quản lý bền vững</strong>
+                <span>Tài nguyên, khí hậu, quy hoạch</span>
+              </button>
+              <button class="impact-row" type="button" data-mini-title="An toàn, an ninh" data-mini-copy="Bản đồ số và mô hình rủi ro hỗ trợ ứng phó thiên tai, cảnh báo sớm và quản trị an toàn cộng đồng.">
+                <strong>An toàn, an ninh</strong>
+                <span>Cảnh báo sớm, ứng phó rủi ro</span>
+              </button>
+            </div>
+            <button class="detail-button" type="button">Xem chi tiết</button>
+          </article>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <p>dialyv1-a15 / static scrollytelling demo</p>
+        <a href="#top">Quay lại đầu trang</a>
+      </footer>
+    </div>
+
+    <div class="modal-shell" id="detailModal" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" aria-label="Đóng" data-close-modal>
+          Đóng
+        </button>
+        <p class="modal-tag" id="modalTag">Chi tiết</p>
+        <h2 id="modalTitle">Tiêu đề</h2>
+        <p class="modal-copy" id="modalCopy"></p>
+      </section>
+    </div>
+
+    <div class="mini-toast" id="miniToast" hidden>
+      <strong id="miniToastTitle"></strong>
+      <p id="miniToastCopy"></p>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
