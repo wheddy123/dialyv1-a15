@@ -13,10 +13,11 @@ const miniToastTitle = document.getElementById("miniToastTitle");
 const miniToastCopy = document.getElementById("miniToastCopy");
 let toastTimeoutId;
 
-const renderFigure = (figureType, figureLabel) => {
+const renderFigure = (figureType, figureLabel, figureImage) => {
   const figures = {
     concept: `
       <div class="figure figure-concept">
+        <img class="figure-image" src="${figureImage}" alt="${figureLabel}" />
         <div class="figure-orbit figure-orbit-large"></div>
         <div class="figure-orbit figure-orbit-small"></div>
         <div class="figure-core">${figureLabel}</div>
@@ -27,6 +28,7 @@ const renderFigure = (figureType, figureLabel) => {
     `,
     factors: `
       <div class="figure figure-factors">
+        <img class="figure-image figure-image-bg" src="${figureImage}" alt="${figureLabel}" />
         <div class="figure-column">
           <strong>Tài nguyên</strong>
           <span>đầu vào</span>
@@ -43,6 +45,7 @@ const renderFigure = (figureType, figureLabel) => {
     `,
     applications: `
       <div class="figure figure-applications">
+        <img class="figure-image figure-image-bg" src="${figureImage}" alt="${figureLabel}" />
         <div class="figure-card">Factory</div>
         <div class="figure-card">Farm</div>
         <div class="figure-card">City</div>
@@ -51,6 +54,7 @@ const renderFigure = (figureType, figureLabel) => {
     `,
     impact: `
       <div class="figure figure-impact">
+        <img class="figure-image figure-image-bg" src="${figureImage}" alt="${figureLabel}" />
         <div class="impact-lane">
           <strong>Thu hẹp khoảng cách địa lý</strong>
           <span>Kết nối, làm việc từ xa, dữ liệu thời gian thực</span>
@@ -76,7 +80,11 @@ const updatePreview = (card) => {
   previewTag.textContent = `${card.dataset.index} / ${card.dataset.label}`;
   previewTitle.textContent = card.dataset.title;
   previewDescription.textContent = card.dataset.description;
-  previewFigure.innerHTML = renderFigure(card.dataset.figureType, card.dataset.figure);
+  previewFigure.innerHTML = renderFigure(
+    card.dataset.figureType,
+    card.dataset.figure,
+    card.dataset.figureImage
+  );
   previewPoints.innerHTML = points;
 };
 
