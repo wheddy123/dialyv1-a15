@@ -5,12 +5,66 @@ const previewDescription = document.getElementById("previewDescription");
 const previewFigure = document.getElementById("previewFigure");
 const previewPoints = document.getElementById("previewPoints");
 const detailModal = document.getElementById("detailModal");
+const modalTag = document.getElementById("modalTag");
 const modalTitle = document.getElementById("modalTitle");
 const modalCopy = document.getElementById("modalCopy");
 const miniToast = document.getElementById("miniToast");
 const miniToastTitle = document.getElementById("miniToastTitle");
 const miniToastCopy = document.getElementById("miniToastCopy");
 let toastTimeoutId;
+
+const renderFigure = (figureType, figureLabel) => {
+  const figures = {
+    concept: `
+      <div class="figure figure-concept">
+        <div class="figure-orbit figure-orbit-large"></div>
+        <div class="figure-orbit figure-orbit-small"></div>
+        <div class="figure-core">${figureLabel}</div>
+        <div class="figure-node node-1"></div>
+        <div class="figure-node node-2"></div>
+        <div class="figure-node node-3"></div>
+      </div>
+    `,
+    factors: `
+      <div class="figure figure-factors">
+        <div class="figure-column">
+          <strong>Tài nguyên</strong>
+          <span>đầu vào</span>
+        </div>
+        <div class="figure-column">
+          <strong>Kết nối</strong>
+          <span>hạ tầng</span>
+        </div>
+        <div class="figure-column">
+          <strong>Nhân lực</strong>
+          <span>kỹ năng</span>
+        </div>
+      </div>
+    `,
+    applications: `
+      <div class="figure figure-applications">
+        <div class="figure-card">Factory</div>
+        <div class="figure-card">Farm</div>
+        <div class="figure-card">City</div>
+        <div class="figure-card">Service</div>
+      </div>
+    `,
+    impact: `
+      <div class="figure figure-impact">
+        <div class="impact-lane">
+          <strong>Thu hẹp khoảng cách địa lý</strong>
+          <span>Kết nối, làm việc từ xa, dữ liệu thời gian thực</span>
+        </div>
+        <div class="impact-lane">
+          <strong>Phân hóa phát triển sâu hơn</strong>
+          <span>Chênh lệch kỹ năng, hạ tầng số, đổi mới sáng tạo</span>
+        </div>
+      </div>
+    `
+  };
+
+  return figures[figureType] || `<span>${figureLabel}</span>`;
+};
 
 const updatePreview = (card) => {
   const points = (card.dataset.points || "")
@@ -22,7 +76,7 @@ const updatePreview = (card) => {
   previewTag.textContent = `${card.dataset.index} / ${card.dataset.label}`;
   previewTitle.textContent = card.dataset.title;
   previewDescription.textContent = card.dataset.description;
-  previewFigure.innerHTML = `<span>${card.dataset.figure}</span>`;
+  previewFigure.innerHTML = renderFigure(card.dataset.figureType, card.dataset.figure);
   previewPoints.innerHTML = points;
 };
 
@@ -86,6 +140,7 @@ document.querySelectorAll(".mini-tile, .impact-row").forEach((button) => {
 });
 
 const openDetail = (card) => {
+  modalTag.textContent = `${card.dataset.index} / ${card.dataset.label}`;
   modalTitle.textContent = card.dataset.detailTitle || card.dataset.title;
   modalCopy.textContent = card.dataset.detailCopy || card.dataset.description;
   detailModal.hidden = false;
